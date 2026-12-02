@@ -1,0 +1,2008 @@
+{
+  "id_curso": "rm-500-phrasal-elite-20261202-r01",
+  "titulo": "500 Phrasal Verbs Élite",
+  "docente": "Rubén Muñoz Valadés",
+  "horas": 97.5,
+  "nivel": "Itinerario previsto A1-C1; no equivale a certificación de nivel",
+  "destinatarios": "Personas adultas, autoaprendizaje con contexto docente y profesional",
+  "modalidad": "Autoformación con práctica oral",
+  "revision": "R01-EN-PRODUCCION",
+  "unidades": [
+    {
+      "id": "U01",
+      "titulo": "Día 1: wake up, get up, come in, sit down, stand up",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Describir rutinas, distinguir despertarse de levantarse y responder instrucciones básicas del aula.",
+      "preguntas": [
+        {
+          "enunciado": "Te despiertas a las siete y sales de la cama a las siete y media. ¿Qué describe las siete y media?",
+          "opciones": [
+            "I wake up at half past seven.",
+            "I get up at half past seven.",
+            "I come in at half past seven."
+          ],
+          "correcta": 1
+        },
+        {
+          "enunciado": "Completa: The trainer ___ up at six on weekdays.",
+          "opciones": [
+            "gets",
+            "get",
+            "getting"
+          ],
+          "correcta": 0
+        },
+        {
+          "enunciado": "Elige la pregunta correcta para preguntar si Ana se despierta temprano.",
+          "opciones": [
+            "Does Ana wakes up early?",
+            "Ana does wake up early?",
+            "Does Ana wake up early?"
+          ],
+          "correcta": 2
+        },
+        {
+          "enunciado": "¿Qué instrucción invita a una persona a entrar?",
+          "opciones": [
+            "Stand up, please.",
+            "Come in, please.",
+            "Sit down, please."
+          ],
+          "correcta": 1
+        },
+        {
+          "enunciado": "Elige la frase correcta para «No me levanto a las cinco».",
+          "opciones": [
+            "I do not get up at five.",
+            "I does not get up at five.",
+            "I do not gets up at five."
+          ],
+          "correcta": 0
+        }
+      ]
+    },
+    {
+      "id": "U02",
+      "titulo": "Día 2: act up, add on, add up, ask around, ask out",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 2.",
+      "preguntas": []
+    },
+    {
+      "id": "U03",
+      "titulo": "Día 3: back away, back down, back up, bail out, bang on",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 3.",
+      "preguntas": []
+    },
+    {
+      "id": "U04",
+      "titulo": "Día 4: bear with, blow away, blow up, boil down to, break away",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 4.",
+      "preguntas": []
+    },
+    {
+      "id": "U05",
+      "titulo": "Día 5: break down, break in, break into, break out, break up",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 5.",
+      "preguntas": []
+    },
+    {
+      "id": "U06",
+      "titulo": "Día 6: bring about, bring back, bring in, bring up, brush up on",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 6.",
+      "preguntas": []
+    },
+    {
+      "id": "U07",
+      "titulo": "Día 7: build up, bump into, burn down, burn out, call back",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 7.",
+      "preguntas": []
+    },
+    {
+      "id": "U08",
+      "titulo": "Día 8: call off, call on, calm down, carry on, carry out",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 8.",
+      "preguntas": []
+    },
+    {
+      "id": "U09",
+      "titulo": "Día 9: catch on, catch up, check in, check out, cheer up",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 9.",
+      "preguntas": []
+    },
+    {
+      "id": "U10",
+      "titulo": "Día 10: chip in, clean up, clear out, close down, come across",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 10.",
+      "preguntas": []
+    },
+    {
+      "id": "U11",
+      "titulo": "Día 11: come down with, come off, come on, come up with, abide by",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 11.",
+      "preguntas": []
+    },
+    {
+      "id": "U12",
+      "titulo": "Día 12: account for, ache for, act on, allow for, answer back",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 12.",
+      "preguntas": []
+    },
+    {
+      "id": "U13",
+      "titulo": "Día 13: answer for, ask about, ask after, ask for, back into",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 13.",
+      "preguntas": []
+    },
+    {
+      "id": "U14",
+      "titulo": "Día 14: back off, back out, bank on, be away, be back",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 14.",
+      "preguntas": []
+    },
+    {
+      "id": "U15",
+      "titulo": "Día 15: be over, be up to, beat up, block off, blow out",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 15.",
+      "preguntas": []
+    },
+    {
+      "id": "U16",
+      "titulo": "Día 16: blow over, book in, bottle up, branch out, break off",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 16.",
+      "preguntas": []
+    },
+    {
+      "id": "U17",
+      "titulo": "Día 17: break through, breeze through, brighten up, bring along, bring down",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 17.",
+      "preguntas": []
+    },
+    {
+      "id": "U18",
+      "titulo": "Día 18: bring forward, bring out, bring together, brush aside, brush off",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 18.",
+      "preguntas": []
+    },
+    {
+      "id": "U19",
+      "titulo": "Día 19: buckle up, bundle up, burn off, burn up, button up",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 19.",
+      "preguntas": []
+    },
+    {
+      "id": "U20",
+      "titulo": "Día 20: buy out, buy up, call for, call in, call up",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 20.",
+      "preguntas": []
+    },
+    {
+      "id": "U21",
+      "titulo": "Día 21: camp out, care for, carry over, cash in, catch up with",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 21.",
+      "preguntas": []
+    },
+    {
+      "id": "U22",
+      "titulo": "Día 22: chase up, check on, check over, check through, chop up",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 22.",
+      "preguntas": []
+    },
+    {
+      "id": "U23",
+      "titulo": "Día 23: clear away, clear up, climb down, cling to, clog up",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 23.",
+      "preguntas": []
+    },
+    {
+      "id": "U24",
+      "titulo": "Día 24: close in, come about, come along, come apart, come around",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 24.",
+      "preguntas": []
+    },
+    {
+      "id": "U25",
+      "titulo": "Día 25: come back, come by, come clean, come down, come forward",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 25.",
+      "preguntas": []
+    },
+    {
+      "id": "U26",
+      "titulo": "Día 26: come from, come out, come over, come through, come up",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 26.",
+      "preguntas": []
+    },
+    {
+      "id": "U27",
+      "titulo": "Día 27: cool down, cope with, count on, count out, crack down on",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 27.",
+      "preguntas": []
+    },
+    {
+      "id": "U28",
+      "titulo": "Día 28: crop up, cross out, curl up, cut back, cut down",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 28.",
+      "preguntas": []
+    },
+    {
+      "id": "U29",
+      "titulo": "Día 29: cut in, cut off, cut out, cut through, dash off",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 29.",
+      "preguntas": []
+    },
+    {
+      "id": "U30",
+      "titulo": "Día 30: dawn on, deal with, delve into, dial in, die away",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 30.",
+      "preguntas": []
+    },
+    {
+      "id": "U31",
+      "titulo": "Día 31: die down, die out, dig in, dig up, dish out",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 31.",
+      "preguntas": []
+    },
+    {
+      "id": "U32",
+      "titulo": "Día 32: do away with, do over, do up, do without, double up",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 32.",
+      "preguntas": []
+    },
+    {
+      "id": "U33",
+      "titulo": "Día 33: drag on, draw back, draw in, draw on, draw out",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 33.",
+      "preguntas": []
+    },
+    {
+      "id": "U34",
+      "titulo": "Día 34: draw up, dream up, dress up, drive away, drop back",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 34.",
+      "preguntas": []
+    },
+    {
+      "id": "U35",
+      "titulo": "Día 35: drop by, drop in, drop off, drop out, drum up",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 35.",
+      "preguntas": []
+    },
+    {
+      "id": "U36",
+      "titulo": "Día 36: ease off, eat out, eat up, end up, face up to",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 36.",
+      "preguntas": []
+    },
+    {
+      "id": "U37",
+      "titulo": "Día 37: fall apart, fall back on, fall behind, fall down, fall for",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 37.",
+      "preguntas": []
+    },
+    {
+      "id": "U38",
+      "titulo": "Día 38: fall off, fall out, fall through, feel for, feel like",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 38.",
+      "preguntas": []
+    },
+    {
+      "id": "U39",
+      "titulo": "Día 39: fight back, figure out, fill in, fill out, fill up",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 39.",
+      "preguntas": []
+    },
+    {
+      "id": "U40",
+      "titulo": "Día 40: find out, fit in, fix up, follow up, fool around",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 40.",
+      "preguntas": []
+    },
+    {
+      "id": "U41",
+      "titulo": "Día 41: get across, get ahead, get along, get around, get away",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 41.",
+      "preguntas": []
+    },
+    {
+      "id": "U42",
+      "titulo": "Día 42: get back, get by, get down, get down to, get in",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 42.",
+      "preguntas": []
+    },
+    {
+      "id": "U43",
+      "titulo": "Día 43: get into, get off, get on, get out, get over",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 43.",
+      "preguntas": []
+    },
+    {
+      "id": "U44",
+      "titulo": "Día 44: get through, get together, give away, give back, give in",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 44.",
+      "preguntas": []
+    },
+    {
+      "id": "U45",
+      "titulo": "Día 45: give off, give out, give up, go about, go after",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 45.",
+      "preguntas": []
+    },
+    {
+      "id": "U46",
+      "titulo": "Día 46: go ahead, go along with, go away, go back, go by",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 46.",
+      "preguntas": []
+    },
+    {
+      "id": "U47",
+      "titulo": "Día 47: go down, go for, go in, go into, go off",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 47.",
+      "preguntas": []
+    },
+    {
+      "id": "U48",
+      "titulo": "Día 48: go on, go out, go over, go through, go under",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 48.",
+      "preguntas": []
+    },
+    {
+      "id": "U49",
+      "titulo": "Día 49: go up, go with, go without, grow apart, grow into",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 49.",
+      "preguntas": []
+    },
+    {
+      "id": "U50",
+      "titulo": "Día 50: grow out of, grow up, hand back, hand down, hand in",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 50.",
+      "preguntas": []
+    },
+    {
+      "id": "U51",
+      "titulo": "Día 51: hand out, hand over, hang around, hang back, hang on",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 51.",
+      "preguntas": []
+    },
+    {
+      "id": "U52",
+      "titulo": "Día 52: hang out, hang up, head for, head off, hear from",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 52.",
+      "preguntas": []
+    },
+    {
+      "id": "U53",
+      "titulo": "Día 53: hear of, help out, hold back, hold on, hold out",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 53.",
+      "preguntas": []
+    },
+    {
+      "id": "U54",
+      "titulo": "Día 54: hold up, hurry up, iron out, join in, keep away",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 54.",
+      "preguntas": []
+    },
+    {
+      "id": "U55",
+      "titulo": "Día 55: keep back, keep down, keep off, keep on, keep out",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 55.",
+      "preguntas": []
+    },
+    {
+      "id": "U56",
+      "titulo": "Día 56: keep up, kick off, knock down, knock out, lay down",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 56.",
+      "preguntas": []
+    },
+    {
+      "id": "U57",
+      "titulo": "Día 57: lay off, lead to, leave behind, leave out, let down",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 57.",
+      "preguntas": []
+    },
+    {
+      "id": "U58",
+      "titulo": "Día 58: let in, let off, let out, lie down, light up",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 58.",
+      "preguntas": []
+    },
+    {
+      "id": "U59",
+      "titulo": "Día 59: line up, live on, live up to, lock up, log in",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 59.",
+      "preguntas": []
+    },
+    {
+      "id": "U60",
+      "titulo": "Día 60: log out, look after, look ahead, look around, look at",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 60.",
+      "preguntas": []
+    },
+    {
+      "id": "U61",
+      "titulo": "Día 61: look back, look down on, look for, look forward to, look into",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 61.",
+      "preguntas": []
+    },
+    {
+      "id": "U62",
+      "titulo": "Día 62: look out, look over, look through, look up, look up to",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 62.",
+      "preguntas": []
+    },
+    {
+      "id": "U63",
+      "titulo": "Día 63: make for, make out, make up, make up for, mark down",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 63.",
+      "preguntas": []
+    },
+    {
+      "id": "U64",
+      "titulo": "Día 64: mark up, mess around, mess up, mix up, move in",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 64.",
+      "preguntas": []
+    },
+    {
+      "id": "U65",
+      "titulo": "Día 65: move on, move out, move up, narrow down, nod off",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 65.",
+      "preguntas": []
+    },
+    {
+      "id": "U66",
+      "titulo": "Día 66: note down, open up, opt out, own up, pack up",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 66.",
+      "preguntas": []
+    },
+    {
+      "id": "U67",
+      "titulo": "Día 67: pass away, pass by, pass on, pass out, pay back",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 67.",
+      "preguntas": []
+    },
+    {
+      "id": "U68",
+      "titulo": "Día 68: pay off, pick out, pick up, pin down, play down",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 68.",
+      "preguntas": []
+    },
+    {
+      "id": "U69",
+      "titulo": "Día 69: play up, point out, pop in, pull apart, pull away",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 69.",
+      "preguntas": []
+    },
+    {
+      "id": "U70",
+      "titulo": "Día 70: pull down, pull in, pull off, pull out, pull over",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 70.",
+      "preguntas": []
+    },
+    {
+      "id": "U71",
+      "titulo": "Día 71: pull through, push ahead, push back, put aside, put away",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 71.",
+      "preguntas": []
+    },
+    {
+      "id": "U72",
+      "titulo": "Día 72: put back, put down, put forward, put off, put on",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 72.",
+      "preguntas": []
+    },
+    {
+      "id": "U73",
+      "titulo": "Día 73: put out, put through, put together, put up, put up with",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 73.",
+      "preguntas": []
+    },
+    {
+      "id": "U74",
+      "titulo": "Día 74: reach out, read out, read through, rely on, ring back",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 74.",
+      "preguntas": []
+    },
+    {
+      "id": "U75",
+      "titulo": "Día 75: ring up, rip off, roll out, round off, rule out",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 75.",
+      "preguntas": []
+    },
+    {
+      "id": "U76",
+      "titulo": "Día 76: run across, run after, run away, run down, run into",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 76.",
+      "preguntas": []
+    },
+    {
+      "id": "U77",
+      "titulo": "Día 77: run out of, run over, run through, save up, see off",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 77.",
+      "preguntas": []
+    },
+    {
+      "id": "U78",
+      "titulo": "Día 78: see through, see to, sell off, sell out, send back",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 78.",
+      "preguntas": []
+    },
+    {
+      "id": "U79",
+      "titulo": "Día 79: send for, send in, send out, set about, set aside",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 79.",
+      "preguntas": []
+    },
+    {
+      "id": "U80",
+      "titulo": "Día 80: set back, set off, set out, set up, settle down",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 80.",
+      "preguntas": []
+    },
+    {
+      "id": "U81",
+      "titulo": "Día 81: settle for, shake off, show around, show off, show up",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 81.",
+      "preguntas": []
+    },
+    {
+      "id": "U82",
+      "titulo": "Día 82: shut down, shut out, shut up, sign in, sign off",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 82.",
+      "preguntas": []
+    },
+    {
+      "id": "U83",
+      "titulo": "Día 83: sign out, sign up, sit back, sit up, sleep in",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 83.",
+      "preguntas": []
+    },
+    {
+      "id": "U84",
+      "titulo": "Día 84: slow down, sort out, speak out, speak up, speed up",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 84.",
+      "preguntas": []
+    },
+    {
+      "id": "U85",
+      "titulo": "Día 85: split up, stand by, stand for, stand out, stand up for",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 85.",
+      "preguntas": []
+    },
+    {
+      "id": "U86",
+      "titulo": "Día 86: start off, start over, stay away, stay in, stay up",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 86.",
+      "preguntas": []
+    },
+    {
+      "id": "U87",
+      "titulo": "Día 87: step down, step in, step up, stick around, stick to",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 87.",
+      "preguntas": []
+    },
+    {
+      "id": "U88",
+      "titulo": "Día 88: stock up, stop by, sum up, switch off, switch on",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 88.",
+      "preguntas": []
+    },
+    {
+      "id": "U89",
+      "titulo": "Día 89: take after, take apart, take away, take back, take down",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 89.",
+      "preguntas": []
+    },
+    {
+      "id": "U90",
+      "titulo": "Día 90: take in, take off, take on, take out, take over",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 90.",
+      "preguntas": []
+    },
+    {
+      "id": "U91",
+      "titulo": "Día 91: take up, talk over, talk through, tear down, tear up",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 91.",
+      "preguntas": []
+    },
+    {
+      "id": "U92",
+      "titulo": "Día 92: tell apart, think ahead, think over, think through, throw away",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 92.",
+      "preguntas": []
+    },
+    {
+      "id": "U93",
+      "titulo": "Día 93: throw out, tidy up, tie up, tone down, top up",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 93.",
+      "preguntas": []
+    },
+    {
+      "id": "U94",
+      "titulo": "Día 94: touch on, track down, trade in, try on, try out",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 94.",
+      "preguntas": []
+    },
+    {
+      "id": "U95",
+      "titulo": "Día 95: turn around, turn away, turn back, turn down, turn in",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 95.",
+      "preguntas": []
+    },
+    {
+      "id": "U96",
+      "titulo": "Día 96: turn into, turn off, turn on, turn out, turn over",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 96.",
+      "preguntas": []
+    },
+    {
+      "id": "U97",
+      "titulo": "Día 97: turn up, use up, walk away, walk out, warm up",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 97.",
+      "preguntas": []
+    },
+    {
+      "id": "U98",
+      "titulo": "Día 98: wash up, watch out, wear out, weed out, weigh up",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 98.",
+      "preguntas": []
+    },
+    {
+      "id": "U99",
+      "titulo": "Día 99: wind down, wind up, wipe out, work on, work out",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 99.",
+      "preguntas": []
+    },
+    {
+      "id": "U100",
+      "titulo": "Día 100: wrap up, write back, write down, write off, write up",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 100.",
+      "preguntas": []
+    },
+    {
+      "id": "U101",
+      "titulo": "Día 101: consolidación y recuperación",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 101.",
+      "preguntas": []
+    },
+    {
+      "id": "U102",
+      "titulo": "Día 102: consolidación y recuperación",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 102.",
+      "preguntas": []
+    },
+    {
+      "id": "U103",
+      "titulo": "Día 103: consolidación y recuperación",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 103.",
+      "preguntas": []
+    },
+    {
+      "id": "U104",
+      "titulo": "Día 104: consolidación y recuperación",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 104.",
+      "preguntas": []
+    },
+    {
+      "id": "U105",
+      "titulo": "Día 105: consolidación y recuperación",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 105.",
+      "preguntas": []
+    },
+    {
+      "id": "U106",
+      "titulo": "Día 106: consolidación y recuperación",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 106.",
+      "preguntas": []
+    },
+    {
+      "id": "U107",
+      "titulo": "Día 107: consolidación y recuperación",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 107.",
+      "preguntas": []
+    },
+    {
+      "id": "U108",
+      "titulo": "Día 108: consolidación y recuperación",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 108.",
+      "preguntas": []
+    },
+    {
+      "id": "U109",
+      "titulo": "Día 109: consolidación y recuperación",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 109.",
+      "preguntas": []
+    },
+    {
+      "id": "U110",
+      "titulo": "Día 110: consolidación y recuperación",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 110.",
+      "preguntas": []
+    },
+    {
+      "id": "U111",
+      "titulo": "Día 111: consolidación y recuperación",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 111.",
+      "preguntas": []
+    },
+    {
+      "id": "U112",
+      "titulo": "Día 112: consolidación y recuperación",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 112.",
+      "preguntas": []
+    },
+    {
+      "id": "U113",
+      "titulo": "Día 113: consolidación y recuperación",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 113.",
+      "preguntas": []
+    },
+    {
+      "id": "U114",
+      "titulo": "Día 114: consolidación y recuperación",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 114.",
+      "preguntas": []
+    },
+    {
+      "id": "U115",
+      "titulo": "Día 115: consolidación y recuperación",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 115.",
+      "preguntas": []
+    },
+    {
+      "id": "U116",
+      "titulo": "Día 116: consolidación y recuperación",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 116.",
+      "preguntas": []
+    },
+    {
+      "id": "U117",
+      "titulo": "Día 117: consolidación y recuperación",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 117.",
+      "preguntas": []
+    },
+    {
+      "id": "U118",
+      "titulo": "Día 118: consolidación y recuperación",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 118.",
+      "preguntas": []
+    },
+    {
+      "id": "U119",
+      "titulo": "Día 119: consolidación y recuperación",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 119.",
+      "preguntas": []
+    },
+    {
+      "id": "U120",
+      "titulo": "Día 120: consolidación y recuperación",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 120.",
+      "preguntas": []
+    },
+    {
+      "id": "U121",
+      "titulo": "Día 121: consolidación y recuperación",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 121.",
+      "preguntas": []
+    },
+    {
+      "id": "U122",
+      "titulo": "Día 122: consolidación y recuperación",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 122.",
+      "preguntas": []
+    },
+    {
+      "id": "U123",
+      "titulo": "Día 123: consolidación y recuperación",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 123.",
+      "preguntas": []
+    },
+    {
+      "id": "U124",
+      "titulo": "Día 124: consolidación y recuperación",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 124.",
+      "preguntas": []
+    },
+    {
+      "id": "U125",
+      "titulo": "Día 125: consolidación y recuperación",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 125.",
+      "preguntas": []
+    },
+    {
+      "id": "U126",
+      "titulo": "Día 126: consolidación y recuperación",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 126.",
+      "preguntas": []
+    },
+    {
+      "id": "U127",
+      "titulo": "Día 127: consolidación y recuperación",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 127.",
+      "preguntas": []
+    },
+    {
+      "id": "U128",
+      "titulo": "Día 128: consolidación y recuperación",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 128.",
+      "preguntas": []
+    },
+    {
+      "id": "U129",
+      "titulo": "Día 129: consolidación y recuperación",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 10,
+          "demostracion": 10,
+          "practica": 20,
+          "evaluacion": 5
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 129.",
+      "preguntas": []
+    },
+    {
+      "id": "U130",
+      "titulo": "Día 130: consolidación y recuperación",
+      "minutos": 45,
+      "sesiones": [
+        {
+          "teoria": 5,
+          "demostracion": 5,
+          "practica": 10,
+          "evaluacion": 25
+        }
+      ],
+      "objetivo": "Recuperar y utilizar el vocabulario programado para el día 130.",
+      "preguntas": []
+    }
+  ]
+}

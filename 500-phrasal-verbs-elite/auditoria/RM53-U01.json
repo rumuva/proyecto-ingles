@@ -1,0 +1,25 @@
+{
+  "version": "5.3.0",
+  "fase": "fuentes",
+  "estado_automatico": "PASS_ESTRUCTURAL",
+  "estado_entrega": "PENDIENTE_REVISION_INDEPENDIENTE",
+  "aprobacion": false,
+  "errores": [],
+  "estadisticas": {
+    "U01": {
+      "objetivos": 110,
+      "teoria": 591,
+      "demostracion": 267,
+      "practica": 1032,
+      "resumen": 118,
+      "glosario": 156
+    }
+  },
+  "avisos": [],
+  "revision_pendiente": [
+    "Exactitud semántica de teoría y claves, soluciones completas, cobertura y tiempos reales",
+    "Licencias, fotografía, isometría, revisión de todas las páginas Word/PDF",
+    "Navegador real, accesibilidad, persistencia, separación docente y seguridad",
+    "Acta independiente con evidencias y huellas de la versión exacta"
+  ]
+}

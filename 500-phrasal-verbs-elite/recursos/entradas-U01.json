@@ -1,0 +1,1007 @@
+[
+  {
+    "id": 482,
+    "verb": "wake up",
+    "level": "A1 orientativo, acepción básica",
+    "advanced_level_note": "El apéndice de doce tiempos se reserva para fases posteriores; no es una exigencia del día 1.",
+    "category": "Rutinas y aula",
+    "day": 1,
+    "ipa": "/weɪk ˈʌp/",
+    "meaning": "despertarse; despertar a alguien",
+    "forms": [
+      "wake",
+      "woke",
+      "woken"
+    ],
+    "class": "Intransitivo: wake up. Transitivo separable: wake somebody up.",
+    "use": "Wake up nombra dejar de dormir; no implica salir de la cama. Con una persona como objeto, el pronombre va entre verbo y partícula: wake me up.",
+    "error": "No digas wake up me. Di wake me up.",
+    "related": "awake; awaken; get up (levantarse, distinto significado)",
+    "examples": [
+      {
+        "tense": "Present Simple",
+        "affirmative": {
+          "en": "My alarm wakes me up at seven.",
+          "es": "El despertador me despierta a las siete."
+        },
+        "negative": {
+          "en": "I do not wake up easily.",
+          "es": "No me despierto fácilmente."
+        },
+        "question": {
+          "en": "Does your daughter wake up before you?",
+          "es": "¿Se despierta tu hija antes que tú?"
+        }
+      },
+      {
+        "tense": "Present Continuous",
+        "affirmative": {
+          "en": "The baby is waking up.",
+          "es": "El bebé se está despertando."
+        },
+        "negative": {
+          "en": "The patients are not waking up yet.",
+          "es": "Los pacientes aún no se están despertando."
+        },
+        "question": {
+          "en": "Are you waking up naturally these days?",
+          "es": "¿Te estás despertando sin despertador estos días?"
+        }
+      },
+      {
+        "tense": "Present Perfect",
+        "affirmative": {
+          "en": "The noise has woken the neighbours up.",
+          "es": "El ruido ha despertado a los vecinos."
+        },
+        "negative": {
+          "en": "He has not woken up yet.",
+          "es": "Él todavía no se ha despertado."
+        },
+        "question": {
+          "en": "Have the children woken up?",
+          "es": "¿Se han despertado los niños?"
+        }
+      },
+      {
+        "tense": "Present Perfect Continuous",
+        "affirmative": {
+          "en": "I have been waking up at four all week.",
+          "es": "Llevo toda la semana despertándome a las cuatro."
+        },
+        "negative": {
+          "en": "She has not been waking up during the night lately.",
+          "es": "Últimamente ella no se ha estado despertando durante la noche."
+        },
+        "question": {
+          "en": "Have you been waking up with a headache?",
+          "es": "¿Te has estado despertando con dolor de cabeza?"
+        }
+      },
+      {
+        "tense": "Past Simple",
+        "affirmative": {
+          "en": "We woke up to the sound of rain.",
+          "es": "Nos despertamos con el sonido de la lluvia."
+        },
+        "negative": {
+          "en": "The storm did not wake Leo up.",
+          "es": "La tormenta no despertó a Leo."
+        },
+        "question": {
+          "en": "Did the notification wake you up?",
+          "es": "¿Te despertó la notificación?"
+        }
+      },
+      {
+        "tense": "Past Continuous",
+        "affirmative": {
+          "en": "Ana was waking up when I called.",
+          "es": "Ana se estaba despertando cuando llamé."
+        },
+        "negative": {
+          "en": "I was not waking up; I was already awake.",
+          "es": "No me estaba despertando; ya estaba despierto."
+        },
+        "question": {
+          "en": "Were the guests waking up when breakfast arrived?",
+          "es": "¿Se estaban despertando los huéspedes cuando llegó el desayuno?"
+        }
+      },
+      {
+        "tense": "Past Perfect",
+        "affirmative": {
+          "en": "The trainer had woken up before the alarm rang.",
+          "es": "El formador se había despertado antes de que sonara el despertador."
+        },
+        "negative": {
+          "en": "We had not woken up when the delivery arrived.",
+          "es": "No nos habíamos despertado cuando llegó el reparto."
+        },
+        "question": {
+          "en": "Had the noise woken you up before I knocked?",
+          "es": "¿Te había despertado el ruido antes de que llamara a la puerta?"
+        }
+      },
+      {
+        "tense": "Past Perfect Continuous",
+        "affirmative": {
+          "en": "He had been waking up tired for weeks before he changed his routine.",
+          "es": "Llevaba semanas despertándose cansado antes de cambiar su rutina."
+        },
+        "negative": {
+          "en": "I had not been waking up in the night before the building work started.",
+          "es": "No me había estado despertando por la noche antes de que empezaran las obras."
+        },
+        "question": {
+          "en": "Had they been waking up early before the trip?",
+          "es": "¿Se habían estado despertando temprano antes del viaje?"
+        }
+      },
+      {
+        "tense": "Future Simple",
+        "affirmative": {
+          "en": "I will wake you up at six.",
+          "es": "Te despertaré a las seis."
+        },
+        "negative": {
+          "en": "This quiet alarm will not wake the whole family up.",
+          "es": "Este despertador silencioso no despertará a toda la familia."
+        },
+        "question": {
+          "en": "Will the dog wake us up again?",
+          "es": "¿Volverá el perro a despertarnos?"
+        }
+      },
+      {
+        "tense": "Future Continuous",
+        "affirmative": {
+          "en": "At seven, the children will be waking up.",
+          "es": "A las siete los niños se estarán despertando."
+        },
+        "negative": {
+          "en": "We will not be waking up to traffic noise at the cottage.",
+          "es": "En la casa rural no nos estaremos despertando con el ruido del tráfico."
+        },
+        "question": {
+          "en": "Will you be waking up earlier during the course?",
+          "es": "¿Te estarás despertando más temprano durante el curso?"
+        }
+      },
+      {
+        "tense": "Future Perfect",
+        "affirmative": {
+          "en": "By the time the webinar starts, I will have woken up properly.",
+          "es": "Cuando empiece el seminario web, ya me habré espabilado del todo."
+        },
+        "negative": {
+          "en": "The baby will not have woken up by six, if the usual routine continues.",
+          "es": "El bebé no se habrá despertado a las seis si sigue su rutina habitual."
+        },
+        "question": {
+          "en": "Will she have woken up by the time we arrive?",
+          "es": "¿Se habrá despertado ella cuando lleguemos?"
+        }
+      },
+      {
+        "tense": "Future Perfect Continuous",
+        "affirmative": {
+          "en": "By Monday, I will have been waking up at dawn for a month.",
+          "es": "Para el lunes llevaré un mes despertándome al amanecer."
+        },
+        "negative": {
+          "en": "By June, he will not have been waking up at five for a whole year; he started in September.",
+          "es": "Para junio él aún no llevará un año entero despertándose a las cinco; empezó en septiembre."
+        },
+        "question": {
+          "en": "By Friday, will they have been waking up early for two weeks?",
+          "es": "¿Para el viernes llevarán dos semanas despertándose temprano?"
+        }
+      }
+    ]
+  },
+  {
+    "id": 214,
+    "verb": "get up",
+    "level": "A1 orientativo, acepción básica",
+    "advanced_level_note": "El apéndice de doce tiempos se reserva para fases posteriores; no es una exigencia del día 1.",
+    "category": "Rutinas y aula",
+    "day": 1,
+    "ipa": "/ɡet ˈʌp/",
+    "meaning": "levantarse de la cama o de una silla",
+    "forms": [
+      "get",
+      "got",
+      "got"
+    ],
+    "class": "Intransitivo en esta acepción; sin objeto que separar.",
+    "use": "Get up indica levantarse. Puedes wake up a las siete y get up a las siete y media. En inglés británico el participio usual es got.",
+    "error": "No confundas got con el participio americano gotten, ni get up con wake up.",
+    "related": "rise; get out of bed; stand up",
+    "examples": [
+      {
+        "tense": "Present Simple",
+        "affirmative": {
+          "en": "I get up at seven on weekdays.",
+          "es": "Me levanto a las siete entre semana."
+        },
+        "negative": {
+          "en": "Marta does not get up early on Sundays.",
+          "es": "Marta no se levanta temprano los domingos."
+        },
+        "question": {
+          "en": "Do you get up before your children?",
+          "es": "¿Te levantas antes que tus hijos?"
+        }
+      },
+      {
+        "tense": "Present Continuous",
+        "affirmative": {
+          "en": "The trainees are getting up from their chairs.",
+          "es": "Los participantes se están levantando de sus sillas."
+        },
+        "negative": {
+          "en": "He is not getting up yet.",
+          "es": "Él aún no se está levantando."
+        },
+        "question": {
+          "en": "Are they getting up to leave?",
+          "es": "¿Se están levantando para marcharse?"
+        }
+      },
+      {
+        "tense": "Present Perfect",
+        "affirmative": {
+          "en": "I have got up early every day this week.",
+          "es": "Me he levantado temprano todos los días de esta semana."
+        },
+        "negative": {
+          "en": "She has not got up yet.",
+          "es": "Ella todavía no se ha levantado."
+        },
+        "question": {
+          "en": "Have the students got up from their seats?",
+          "es": "¿Se han levantado los alumnos de sus asientos?"
+        }
+      },
+      {
+        "tense": "Present Perfect Continuous",
+        "affirmative": {
+          "en": "We have been getting up early since the course started.",
+          "es": "Llevamos levantándonos temprano desde que empezó el curso."
+        },
+        "negative": {
+          "en": "Luis has not been getting up before dawn lately.",
+          "es": "Luis no se ha estado levantando antes del amanecer últimamente."
+        },
+        "question": {
+          "en": "Have you been getting up at six this month?",
+          "es": "¿Te has estado levantando a las seis este mes?"
+        }
+      },
+      {
+        "tense": "Past Simple",
+        "affirmative": {
+          "en": "The trainer got up at six yesterday.",
+          "es": "El formador se levantó ayer a las seis."
+        },
+        "negative": {
+          "en": "I did not get up when the alarm rang.",
+          "es": "No me levanté cuando sonó el despertador."
+        },
+        "question": {
+          "en": "Did Ana get up before the interview?",
+          "es": "¿Se levantó Ana antes de la entrevista?"
+        }
+      },
+      {
+        "tense": "Past Continuous",
+        "affirmative": {
+          "en": "I was getting up when the phone rang.",
+          "es": "Me estaba levantando cuando sonó el teléfono."
+        },
+        "negative": {
+          "en": "The participants were not getting up; they were stretching.",
+          "es": "Los participantes no se estaban levantando; se estaban estirando."
+        },
+        "question": {
+          "en": "Was he getting up when you arrived?",
+          "es": "¿Se estaba levantando él cuando llegaste?"
+        }
+      },
+      {
+        "tense": "Past Perfect",
+        "affirmative": {
+          "en": "We had got up before the taxi arrived.",
+          "es": "Nos habíamos levantado antes de que llegara el taxi."
+        },
+        "negative": {
+          "en": "She had not got up by the time I left.",
+          "es": "Ella no se había levantado cuando me marché."
+        },
+        "question": {
+          "en": "Had you got up before the power cut?",
+          "es": "¿Te habías levantado antes del corte de luz?"
+        }
+      },
+      {
+        "tense": "Past Perfect Continuous",
+        "affirmative": {
+          "en": "I had been getting up at five for a month before I changed jobs.",
+          "es": "Llevaba un mes levantándome a las cinco cuando cambié de trabajo."
+        },
+        "negative": {
+          "en": "They had not been getting up early before the training began.",
+          "es": "No habían estado levantándose temprano antes de que comenzara la formación."
+        },
+        "question": {
+          "en": "Had Marta been getting up early before she became a trainer?",
+          "es": "¿Había estado Marta levantándose temprano antes de convertirse en formadora?"
+        }
+      },
+      {
+        "tense": "Future Simple",
+        "affirmative": {
+          "en": "I will get up earlier tomorrow.",
+          "es": "Mañana me levantaré más temprano."
+        },
+        "negative": {
+          "en": "The guests will not get up before eight.",
+          "es": "Los huéspedes no se levantarán antes de las ocho."
+        },
+        "question": {
+          "en": "Will you get up in time for the webinar?",
+          "es": "¿Te levantarás a tiempo para el seminario web?"
+        }
+      },
+      {
+        "tense": "Future Continuous",
+        "affirmative": {
+          "en": "At six tomorrow, I will be getting up for work.",
+          "es": "Mañana a las seis me estaré levantando para ir a trabajar."
+        },
+        "negative": {
+          "en": "She will not be getting up early during her holiday.",
+          "es": "Ella no se estará levantando temprano durante sus vacaciones."
+        },
+        "question": {
+          "en": "Will the trainees be getting up earlier next week?",
+          "es": "¿Se estarán levantando más temprano los participantes la semana que viene?"
+        }
+      },
+      {
+        "tense": "Future Perfect",
+        "affirmative": {
+          "en": "By seven tomorrow, I will have got up and made breakfast.",
+          "es": "Mañana a las siete ya me habré levantado y habré preparado el desayuno."
+        },
+        "negative": {
+          "en": "He will not have got up by the time we leave at five.",
+          "es": "Él no se habrá levantado cuando nos marchemos a las cinco."
+        },
+        "question": {
+          "en": "Will everyone have got up by eight?",
+          "es": "¿Se habrá levantado todo el mundo a las ocho?"
+        }
+      },
+      {
+        "tense": "Future Perfect Continuous",
+        "affirmative": {
+          "en": "By Friday, I will have been getting up at six for three weeks.",
+          "es": "Para el viernes llevaré tres semanas levantándome a las seis."
+        },
+        "negative": {
+          "en": "By next month, she will not have been getting up early for a full year; she only started in June.",
+          "es": "El mes que viene ella aún no llevará un año completo levantándose temprano; empezó en junio."
+        },
+        "question": {
+          "en": "By June, will you have been getting up at five for six months?",
+          "es": "¿Para junio llevarás seis meses levantándote a las cinco?"
+        }
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "verb": "come in",
+    "level": "A1 orientativo, acepción básica",
+    "advanced_level_note": "El apéndice de doce tiempos se reserva para fases posteriores; no es una exigencia del día 1.",
+    "category": "Rutinas y aula",
+    "day": 1,
+    "ipa": "/kʌm ˈɪn/",
+    "meaning": "entrar; llegar o recibirse pedidos, consultas e información",
+    "forms": [
+      "come",
+      "came",
+      "come"
+    ],
+    "class": "Intransitivo en las acepciones trabajadas; no se separa.",
+    "use": "Come in presenta la entrada desde el punto de vista de quien está dentro o del destino. Para añadir un lugar puede emplearse come into the classroom.",
+    "error": "No uses come in the classroom como modelo de entrar en; usa come into the classroom.",
+    "related": "enter; come into; go in (otra perspectiva)",
+    "examples": [
+      {
+        "tense": "Present Simple",
+        "affirmative": {
+          "en": "The receptionist comes in at nine.",
+          "es": "La recepcionista entra a las nueve."
+        },
+        "negative": {
+          "en": "Visitors do not come in through this door.",
+          "es": "Las visitas no entran por esta puerta."
+        },
+        "question": {
+          "en": "Does the trainer come in before the class starts?",
+          "es": "¿Entra el formador antes de que empiece la clase?"
+        }
+      },
+      {
+        "tense": "Present Continuous",
+        "affirmative": {
+          "en": "The learners are coming in now.",
+          "es": "Los alumnos están entrando ahora."
+        },
+        "negative": {
+          "en": "The technician is not coming in; he is waiting outside.",
+          "es": "El técnico no está entrando; está esperando fuera."
+        },
+        "question": {
+          "en": "Are the delegates coming in through the side entrance?",
+          "es": "¿Están entrando los asistentes por la entrada lateral?"
+        }
+      },
+      {
+        "tense": "Present Perfect",
+        "affirmative": {
+          "en": "All the participants have come in.",
+          "es": "Ya han entrado todos los participantes."
+        },
+        "negative": {
+          "en": "The last candidate has not come in yet.",
+          "es": "El último candidato todavía no ha entrado."
+        },
+        "question": {
+          "en": "Have the visitors come in already?",
+          "es": "¿Han entrado ya las visitas?"
+        }
+      },
+      {
+        "tense": "Present Perfect Continuous",
+        "affirmative": {
+          "en": "People have been coming in all morning.",
+          "es": "Lleva entrando gente toda la mañana."
+        },
+        "negative": {
+          "en": "Customers have not been coming in as often since the road closed.",
+          "es": "Los clientes no han estado entrando tan a menudo desde que cerraron la carretera."
+        },
+        "question": {
+          "en": "Have new enquiries been coming in this week?",
+          "es": "¿Han estado llegando nuevas consultas esta semana?"
+        }
+      },
+      {
+        "tense": "Past Simple",
+        "affirmative": {
+          "en": "The manager came in just before lunch.",
+          "es": "El responsable entró justo antes de comer."
+        },
+        "negative": {
+          "en": "You did not come in through the main door.",
+          "es": "No entraste por la puerta principal."
+        },
+        "question": {
+          "en": "Did Sara come in after the break?",
+          "es": "¿Entró Sara después del descanso?"
+        }
+      },
+      {
+        "tense": "Past Continuous",
+        "affirmative": {
+          "en": "I was coming in when you called my name.",
+          "es": "Estaba entrando cuando dijiste mi nombre."
+        },
+        "negative": {
+          "en": "They were not coming in; they were leaving.",
+          "es": "No estaban entrando; estaban saliendo."
+        },
+        "question": {
+          "en": "Was the trainer coming in when the lights went out?",
+          "es": "¿Estaba entrando el formador cuando se apagaron las luces?"
+        }
+      },
+      {
+        "tense": "Past Perfect",
+        "affirmative": {
+          "en": "We had come in before the rain started.",
+          "es": "Habíamos entrado antes de que empezara a llover."
+        },
+        "negative": {
+          "en": "The students had not come in when I tested the projector.",
+          "es": "Los alumnos no habían entrado cuando probé el proyector."
+        },
+        "question": {
+          "en": "Had Marta come in before you closed the door?",
+          "es": "¿Había entrado Marta antes de que cerraras la puerta?"
+        }
+      },
+      {
+        "tense": "Past Perfect Continuous",
+        "affirmative": {
+          "en": "Visitors had been coming in for an hour when the exhibition opened officially.",
+          "es": "Llevaba una hora entrando gente cuando se inauguró oficialmente la exposición."
+        },
+        "negative": {
+          "en": "Orders had not been coming in regularly before the campaign.",
+          "es": "Los pedidos no habían estado llegando con regularidad antes de la campaña."
+        },
+        "question": {
+          "en": "Had customers been coming in all morning before you opened the second till?",
+          "es": "¿Llevaban entrando clientes toda la mañana antes de que abrieras la segunda caja?"
+        }
+      },
+      {
+        "tense": "Future Simple",
+        "affirmative": {
+          "en": "I will come in after you.",
+          "es": "Entraré después de ti."
+        },
+        "negative": {
+          "en": "The delivery driver will not come in without permission.",
+          "es": "El repartidor no entrará sin permiso."
+        },
+        "question": {
+          "en": "Will you come in for a moment?",
+          "es": "¿Entrarás un momento?"
+        }
+      },
+      {
+        "tense": "Future Continuous",
+        "affirmative": {
+          "en": "At nine, the trainees will be coming in.",
+          "es": "A las nueve los participantes estarán entrando."
+        },
+        "negative": {
+          "en": "People will not be coming in through this door during the repairs.",
+          "es": "Durante las obras no estará entrando gente por esta puerta."
+        },
+        "question": {
+          "en": "Will applications be coming in over the weekend?",
+          "es": "¿Estarán llegando solicitudes durante el fin de semana?"
+        }
+      },
+      {
+        "tense": "Future Perfect",
+        "affirmative": {
+          "en": "By ten, everyone will have come in.",
+          "es": "A las diez ya habrá entrado todo el mundo."
+        },
+        "negative": {
+          "en": "The last group will not have come in by the time the first session starts.",
+          "es": "El último grupo no habrá entrado cuando comience la primera sesión."
+        },
+        "question": {
+          "en": "Will all the delegates have come in by nine?",
+          "es": "¿Habrán entrado todos los asistentes a las nueve?"
+        }
+      },
+      {
+        "tense": "Future Perfect Continuous",
+        "affirmative": {
+          "en": "By noon, visitors will have been coming in for three hours.",
+          "es": "Al mediodía llevará tres horas entrando gente."
+        },
+        "negative": {
+          "en": "By ten, orders will not have been coming in for a full hour; the website opens at half past nine.",
+          "es": "A las diez aún no llevará una hora completa llegando pedidos; la web abre a las nueve y media."
+        },
+        "question": {
+          "en": "By five, will enquiries have been coming in all day?",
+          "es": "¿A las cinco llevarán todo el día llegando consultas?"
+        }
+      }
+    ]
+  },
+  {
+    "id": 411,
+    "verb": "sit down",
+    "level": "A1 orientativo, acepción básica",
+    "advanced_level_note": "El apéndice de doce tiempos se reserva para fases posteriores; no es una exigencia del día 1.",
+    "category": "Rutinas y aula",
+    "day": 1,
+    "ipa": "/sɪt ˈdaʊn/",
+    "meaning": "sentarse; empezar una actividad sentado",
+    "forms": [
+      "sit",
+      "sat",
+      "sat"
+    ],
+    "class": "Intransitivo en sentarse. Existe sit somebody down, transitivo separable, para hacer que alguien se siente.",
+    "use": "Sit down marca pasar a estar sentado. Be sitting describe estar sentado. Los perfectos continuos de este apéndice expresan sentarse repetidamente; no una sola acción prolongada.",
+    "error": "No digas sitted. Pasado y participio: sat.",
+    "related": "take a seat; be seated; sit",
+    "examples": [
+      {
+        "tense": "Present Simple",
+        "affirmative": {
+          "en": "I sit down to plan my lessons after breakfast.",
+          "es": "Me siento a planificar mis clases después de desayunar."
+        },
+        "negative": {
+          "en": "The trainer does not sit down during the demonstration.",
+          "es": "El formador no se sienta durante la demostración."
+        },
+        "question": {
+          "en": "Do the candidates sit down before the interview starts?",
+          "es": "¿Se sientan los candidatos antes de que empiece la entrevista?"
+        }
+      },
+      {
+        "tense": "Present Continuous",
+        "affirmative": {
+          "en": "Marta is sitting down beside the window.",
+          "es": "Marta se está sentando junto a la ventana."
+        },
+        "negative": {
+          "en": "We are not sitting down yet.",
+          "es": "Todavía no nos estamos sentando."
+        },
+        "question": {
+          "en": "Are the guests sitting down now?",
+          "es": "¿Se están sentando ahora los invitados?"
+        }
+      },
+      {
+        "tense": "Present Perfect",
+        "affirmative": {
+          "en": "The learners have sat down.",
+          "es": "Los alumnos se han sentado."
+        },
+        "negative": {
+          "en": "I have not sat down since breakfast.",
+          "es": "No me he sentado desde el desayuno."
+        },
+        "question": {
+          "en": "Has the interviewer sat down yet?",
+          "es": "¿Se ha sentado ya la persona que hace la entrevista?"
+        }
+      },
+      {
+        "tense": "Present Perfect Continuous",
+        "affirmative": {
+          "en": "I have been sitting down every ten minutes because my leg hurts.",
+          "es": "Me he estado sentando cada diez minutos porque me duele la pierna."
+        },
+        "negative": {
+          "en": "She has not been sitting down between tasks lately.",
+          "es": "Ella no se ha estado sentando entre tareas últimamente."
+        },
+        "question": {
+          "en": "Have you been sitting down to eat properly this week?",
+          "es": "¿Te has estado sentando a comer tranquilamente esta semana?"
+        }
+      },
+      {
+        "tense": "Past Simple",
+        "affirmative": {
+          "en": "We sat down to discuss the timetable.",
+          "es": "Nos sentamos a hablar del horario."
+        },
+        "negative": {
+          "en": "He did not sit down until everyone arrived.",
+          "es": "Él no se sentó hasta que llegó todo el mundo."
+        },
+        "question": {
+          "en": "Did the client sit down beside you?",
+          "es": "¿Se sentó el cliente a tu lado?"
+        }
+      },
+      {
+        "tense": "Past Continuous",
+        "affirmative": {
+          "en": "The candidates were sitting down when the interviewer entered.",
+          "es": "Los candidatos se estaban sentando cuando entró la persona que iba a entrevistarlos."
+        },
+        "negative": {
+          "en": "I was not sitting down; I was picking up a pen.",
+          "es": "No me estaba sentando; estaba recogiendo un bolígrafo."
+        },
+        "question": {
+          "en": "Was she sitting down when she lost her balance?",
+          "es": "¿Se estaba sentando ella cuando perdió el equilibrio?"
+        }
+      },
+      {
+        "tense": "Past Perfect",
+        "affirmative": {
+          "en": "Ana had sat down before the presentation began.",
+          "es": "Ana se había sentado antes de que empezara la presentación."
+        },
+        "negative": {
+          "en": "They had not sat down when the alarm sounded.",
+          "es": "No se habían sentado cuando sonó la alarma."
+        },
+        "question": {
+          "en": "Had you sat down before the trainer spoke?",
+          "es": "¿Te habías sentado antes de que hablara el formador?"
+        }
+      },
+      {
+        "tense": "Past Perfect Continuous",
+        "affirmative": {
+          "en": "He had been sitting down to write every morning before he changed his schedule.",
+          "es": "Había estado sentándose a escribir cada mañana antes de cambiar su horario."
+        },
+        "negative": {
+          "en": "We had not been sitting down together for meals before the holiday.",
+          "es": "No habíamos estado sentándonos juntos a comer antes de las vacaciones."
+        },
+        "question": {
+          "en": "Had you been sitting down more often because of the pain?",
+          "es": "¿Te habías estado sentando más a menudo por el dolor?"
+        }
+      },
+      {
+        "tense": "Future Simple",
+        "affirmative": {
+          "en": "I will sit down when the explanation ends.",
+          "es": "Me sentaré cuando termine la explicación."
+        },
+        "negative": {
+          "en": "The presenter will not sit down until the questions are over.",
+          "es": "La persona que presenta no se sentará hasta que terminen las preguntas."
+        },
+        "question": {
+          "en": "Will you sit down next to me?",
+          "es": "¿Te sentarás a mi lado?"
+        }
+      },
+      {
+        "tense": "Future Continuous",
+        "affirmative": {
+          "en": "At one, we will be sitting down to lunch.",
+          "es": "A la una nos estaremos sentando a comer."
+        },
+        "negative": {
+          "en": "They will not be sitting down to dinner at six; the restaurant opens at eight.",
+          "es": "No se estarán sentando a cenar a las seis; el restaurante abre a las ocho."
+        },
+        "question": {
+          "en": "Will the guests be sitting down when the music starts?",
+          "es": "¿Se estarán sentando los invitados cuando empiece la música?"
+        }
+      },
+      {
+        "tense": "Future Perfect",
+        "affirmative": {
+          "en": "By the time I start, everyone will have sat down.",
+          "es": "Cuando empiece, ya se habrá sentado todo el mundo."
+        },
+        "negative": {
+          "en": "The audience will not have sat down by eight if the doors open at eight.",
+          "es": "El público no se habrá sentado a las ocho si las puertas abren a las ocho."
+        },
+        "question": {
+          "en": "Will the panel have sat down before we enter?",
+          "es": "¿Se habrá sentado el tribunal antes de que entremos?"
+        }
+      },
+      {
+        "tense": "Future Perfect Continuous",
+        "affirmative": {
+          "en": "By Friday, I will have been sitting down to write every morning for a month.",
+          "es": "Para el viernes llevaré un mes sentándome a escribir todas las mañanas."
+        },
+        "negative": {
+          "en": "By June, we will not have been sitting down for weekly reviews for a full year; we started in January.",
+          "es": "Para junio aún no llevaremos un año entero sentándonos a hacer revisiones semanales; empezamos en enero."
+        },
+        "question": {
+          "en": "By next week, will you have been sitting down to study daily for a month?",
+          "es": "¿La semana que viene llevarás un mes sentándote a estudiar a diario?"
+        }
+      }
+    ]
+  },
+  {
+    "id": 423,
+    "verb": "stand up",
+    "level": "A1 orientativo, acepción básica",
+    "advanced_level_note": "El apéndice de doce tiempos se reserva para fases posteriores; no es una exigencia del día 1.",
+    "category": "Rutinas y aula",
+    "day": 1,
+    "ipa": "/stænd ˈʌp/",
+    "meaning": "ponerse de pie; levantarse de un asiento",
+    "forms": [
+      "stand",
+      "stood",
+      "stood"
+    ],
+    "class": "Intransitivo en ponerse de pie. Otras acepciones tienen otras construcciones.",
+    "use": "Stand up marca incorporarse. Be standing describe estar de pie. Stand somebody up (dejar plantado) es otra acepción y sí lleva objeto; stand up for significa defender.",
+    "error": "No digas standed. Pasado y participio: stood.",
+    "related": "rise; get to your feet; stand up for (defender)",
+    "examples": [
+      {
+        "tense": "Present Simple",
+        "affirmative": {
+          "en": "The students stand up when they practise the dialogue.",
+          "es": "Los alumnos se ponen de pie cuando practican el diálogo."
+        },
+        "negative": {
+          "en": "I do not stand up whenever someone enters.",
+          "es": "No me pongo de pie cada vez que entra alguien."
+        },
+        "question": {
+          "en": "Does the speaker stand up to answer questions?",
+          "es": "¿Se pone de pie el ponente para responder a las preguntas?"
+        }
+      },
+      {
+        "tense": "Present Continuous",
+        "affirmative": {
+          "en": "The audience is standing up to applaud.",
+          "es": "El público se está poniendo de pie para aplaudir."
+        },
+        "negative": {
+          "en": "He is not standing up; he is reaching for his bag.",
+          "es": "Él no se está poniendo de pie; está alargando el brazo para coger su bolsa."
+        },
+        "question": {
+          "en": "Are you standing up to leave?",
+          "es": "¿Te estás poniendo de pie para marcharte?"
+        }
+      },
+      {
+        "tense": "Present Perfect",
+        "affirmative": {
+          "en": "Everyone has stood up.",
+          "es": "Todo el mundo se ha puesto de pie."
+        },
+        "negative": {
+          "en": "The patient has not stood up since the operation.",
+          "es": "El paciente no se ha puesto de pie desde la operación."
+        },
+        "question": {
+          "en": "Have the delegates stood up for the photograph?",
+          "es": "¿Se han puesto de pie los asistentes para la fotografía?"
+        }
+      },
+      {
+        "tense": "Present Perfect Continuous",
+        "affirmative": {
+          "en": "I have been standing up every hour to stretch.",
+          "es": "Me he estado poniendo de pie cada hora para estirarme."
+        },
+        "negative": {
+          "en": "She has not been standing up during meetings lately.",
+          "es": "Ella no se ha estado poniendo de pie durante las reuniones últimamente."
+        },
+        "question": {
+          "en": "Have the trainees been standing up to practise their talks?",
+          "es": "¿Se han estado poniendo de pie los participantes para practicar sus intervenciones?"
+        }
+      },
+      {
+        "tense": "Past Simple",
+        "affirmative": {
+          "en": "The trainer stood up to welcome the group.",
+          "es": "El formador se puso de pie para dar la bienvenida al grupo."
+        },
+        "negative": {
+          "en": "We did not stand up during the recording.",
+          "es": "No nos pusimos de pie durante la grabación."
+        },
+        "question": {
+          "en": "Did the candidate stand up to shake hands?",
+          "es": "¿Se puso de pie el candidato para dar la mano?"
+        }
+      },
+      {
+        "tense": "Past Continuous",
+        "affirmative": {
+          "en": "I was standing up when the chair moved.",
+          "es": "Me estaba poniendo de pie cuando se movió la silla."
+        },
+        "negative": {
+          "en": "They were not standing up; they were moving their chairs.",
+          "es": "No se estaban poniendo de pie; estaban moviendo las sillas."
+        },
+        "question": {
+          "en": "Was Leo standing up when you took the photograph?",
+          "es": "¿Se estaba poniendo de pie Leo cuando hiciste la fotografía?"
+        }
+      },
+      {
+        "tense": "Past Perfect",
+        "affirmative": {
+          "en": "The guests had stood up before the host entered.",
+          "es": "Los invitados se habían puesto de pie antes de que entrara el anfitrión."
+        },
+        "negative": {
+          "en": "I had not stood up when the photographer gave the signal.",
+          "es": "No me había puesto de pie cuando el fotógrafo dio la señal."
+        },
+        "question": {
+          "en": "Had the learners stood up before the exercise started?",
+          "es": "¿Se habían puesto de pie los alumnos antes de que empezara el ejercicio?"
+        }
+      },
+      {
+        "tense": "Past Perfect Continuous",
+        "affirmative": {
+          "en": "We had been standing up every half-hour before the manager suggested walking breaks.",
+          "es": "Habíamos estado poniéndonos de pie cada media hora antes de que el responsable propusiera pausas para caminar."
+        },
+        "negative": {
+          "en": "He had not been standing up regularly before he set a reminder.",
+          "es": "No había estado poniéndose de pie con regularidad antes de programar un recordatorio."
+        },
+        "question": {
+          "en": "Had you been standing up between calls before you changed desks?",
+          "es": "¿Te habías estado poniendo de pie entre llamadas antes de cambiar de mesa?"
+        }
+      },
+      {
+        "tense": "Future Simple",
+        "affirmative": {
+          "en": "I will stand up so everyone can see me.",
+          "es": "Me pondré de pie para que todo el mundo pueda verme."
+        },
+        "negative": {
+          "en": "The injured player will not stand up without help.",
+          "es": "El jugador lesionado no se pondrá de pie sin ayuda."
+        },
+        "question": {
+          "en": "Will the volunteers stand up when I call their names?",
+          "es": "¿Se pondrán de pie los voluntarios cuando diga sus nombres?"
+        }
+      },
+      {
+        "tense": "Future Continuous",
+        "affirmative": {
+          "en": "At the end of the concert, people will be standing up to applaud.",
+          "es": "Al final del concierto la gente se estará poniendo de pie para aplaudir."
+        },
+        "negative": {
+          "en": "We will not be standing up during the silent minute; we have been asked to remain seated.",
+          "es": "No nos estaremos poniendo de pie durante el minuto de silencio; nos han pedido que permanezcamos sentados."
+        },
+        "question": {
+          "en": "Will the participants be standing up for the next activity?",
+          "es": "¿Se estarán poniendo de pie los participantes para la próxima actividad?"
+        }
+      },
+      {
+        "tense": "Future Perfect",
+        "affirmative": {
+          "en": "By the time the camera starts, everyone will have stood up.",
+          "es": "Cuando empiece a grabar la cámara, ya se habrá puesto de pie todo el mundo."
+        },
+        "negative": {
+          "en": "He will not have stood up by then if he still needs assistance.",
+          "es": "Para entonces él no se habrá puesto de pie si todavía necesita ayuda."
+        },
+        "question": {
+          "en": "Will all the volunteers have stood up before I begin?",
+          "es": "¿Se habrán puesto de pie todos los voluntarios antes de que empiece?"
+        }
+      },
+      {
+        "tense": "Future Perfect Continuous",
+        "affirmative": {
+          "en": "By Friday, I will have been standing up every hour for six weeks.",
+          "es": "Para el viernes llevaré seis semanas poniéndome de pie cada hora."
+        },
+        "negative": {
+          "en": "By May, she will not have been standing up for hourly breaks for a full year; she started in December.",
+          "es": "Para mayo ella aún no llevará un año completo poniéndose de pie para hacer pausas cada hora; empezó en diciembre."
+        },
+        "question": {
+          "en": "By next month, will they have been standing up to rehearse daily for four weeks?",
+          "es": "¿El mes que viene llevarán cuatro semanas poniéndose de pie para ensayar a diario?"
+        }
+      }
+    ]
+  }
+]

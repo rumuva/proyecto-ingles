@@ -1,0 +1,3002 @@
+[
+  {
+    "id": 1,
+    "verb": "act up",
+    "meaning": "fallar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 2,
+    "verb": "add on",
+    "meaning": "añadir",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 3,
+    "verb": "add up",
+    "meaning": "tener sentido",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 4,
+    "verb": "ask around",
+    "meaning": "preguntar a varias personas",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 5,
+    "verb": "ask out",
+    "meaning": "invitar a salir",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 6,
+    "verb": "back away",
+    "meaning": "retroceder",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 7,
+    "verb": "back down",
+    "meaning": "ceder",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 8,
+    "verb": "back up",
+    "meaning": "respaldar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 9,
+    "verb": "bail out",
+    "meaning": "rescatar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 10,
+    "verb": "bang on",
+    "meaning": "hablar insistentemente",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 11,
+    "verb": "bear with",
+    "meaning": "tener paciencia con",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 12,
+    "verb": "blow away",
+    "meaning": "impresionar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 13,
+    "verb": "blow up",
+    "meaning": "explotar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 14,
+    "verb": "boil down to",
+    "meaning": "reducirse a",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 15,
+    "verb": "break away",
+    "meaning": "separarse",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 16,
+    "verb": "break down",
+    "meaning": "averiarse",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 17,
+    "verb": "break in",
+    "meaning": "entrar por la fuerza",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 18,
+    "verb": "break into",
+    "meaning": "irrumpir en",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 19,
+    "verb": "break out",
+    "meaning": "estallar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 20,
+    "verb": "break up",
+    "meaning": "terminar una relación",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 21,
+    "verb": "bring about",
+    "meaning": "provocar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 22,
+    "verb": "bring back",
+    "meaning": "traer de vuelta",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 23,
+    "verb": "bring in",
+    "meaning": "introducir",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 24,
+    "verb": "bring up",
+    "meaning": "mencionar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 25,
+    "verb": "brush up on",
+    "meaning": "repasar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 26,
+    "verb": "build up",
+    "meaning": "acumular",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 27,
+    "verb": "bump into",
+    "meaning": "encontrarse por casualidad",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 28,
+    "verb": "burn down",
+    "meaning": "arder por completo",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 29,
+    "verb": "burn out",
+    "meaning": "agotarse",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 30,
+    "verb": "call back",
+    "meaning": "devolver una llamada",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 31,
+    "verb": "call off",
+    "meaning": "cancelar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 32,
+    "verb": "call on",
+    "meaning": "visitar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 33,
+    "verb": "calm down",
+    "meaning": "calmarse",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 34,
+    "verb": "carry on",
+    "meaning": "continuar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 35,
+    "verb": "carry out",
+    "meaning": "llevar a cabo",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 36,
+    "verb": "catch on",
+    "meaning": "entender",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 37,
+    "verb": "catch up",
+    "meaning": "ponerse al día",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 38,
+    "verb": "check in",
+    "meaning": "registrarse",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 39,
+    "verb": "check out",
+    "meaning": "examinar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 40,
+    "verb": "cheer up",
+    "meaning": "animarse",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 41,
+    "verb": "chip in",
+    "meaning": "contribuir",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 42,
+    "verb": "clean up",
+    "meaning": "limpiar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 43,
+    "verb": "clear out",
+    "meaning": "vaciar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 44,
+    "verb": "close down",
+    "meaning": "cerrar definitivamente",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 45,
+    "verb": "come across",
+    "meaning": "encontrar por casualidad",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 46,
+    "verb": "come down with",
+    "meaning": "contraer una enfermedad",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 47,
+    "verb": "come in",
+    "meaning": "entrar",
+    "status": "entrada ampliada en U01"
+  },
+  {
+    "id": 48,
+    "verb": "come off",
+    "meaning": "salir bien",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 49,
+    "verb": "come on",
+    "meaning": "darse prisa",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 50,
+    "verb": "come up with",
+    "meaning": "idear",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 51,
+    "verb": "abide by",
+    "meaning": "acatar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 52,
+    "verb": "account for",
+    "meaning": "explicar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 53,
+    "verb": "ache for",
+    "meaning": "anhelar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 54,
+    "verb": "act on",
+    "meaning": "actuar conforme a",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 55,
+    "verb": "allow for",
+    "meaning": "tener en cuenta",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 56,
+    "verb": "answer back",
+    "meaning": "contestar de malos modos",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 57,
+    "verb": "answer for",
+    "meaning": "responder por",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 58,
+    "verb": "ask about",
+    "meaning": "preguntar acerca de",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 59,
+    "verb": "ask after",
+    "meaning": "preguntar por",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 60,
+    "verb": "ask for",
+    "meaning": "pedir",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 61,
+    "verb": "back into",
+    "meaning": "entrar marcha atrás en",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 62,
+    "verb": "back off",
+    "meaning": "apartarse",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 63,
+    "verb": "back out",
+    "meaning": "echarse atrás",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 64,
+    "verb": "bank on",
+    "meaning": "confiar en",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 65,
+    "verb": "be away",
+    "meaning": "estar fuera",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 66,
+    "verb": "be back",
+    "meaning": "estar de vuelta",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 67,
+    "verb": "be over",
+    "meaning": "haber terminado",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 68,
+    "verb": "be up to",
+    "meaning": "estar haciendo",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 69,
+    "verb": "beat up",
+    "meaning": "golpear",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 70,
+    "verb": "block off",
+    "meaning": "bloquear",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 71,
+    "verb": "blow out",
+    "meaning": "apagar soplando",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 72,
+    "verb": "blow over",
+    "meaning": "pasar sin consecuencias",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 73,
+    "verb": "book in",
+    "meaning": "registrarse",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 74,
+    "verb": "bottle up",
+    "meaning": "reprimir",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 75,
+    "verb": "branch out",
+    "meaning": "diversificarse",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 76,
+    "verb": "break off",
+    "meaning": "interrumpir",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 77,
+    "verb": "break through",
+    "meaning": "abrirse paso",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 78,
+    "verb": "breeze through",
+    "meaning": "superar fácilmente",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 79,
+    "verb": "brighten up",
+    "meaning": "alegrar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 80,
+    "verb": "bring along",
+    "meaning": "traer consigo",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 81,
+    "verb": "bring down",
+    "meaning": "reducir",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 82,
+    "verb": "bring forward",
+    "meaning": "adelantar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 83,
+    "verb": "bring out",
+    "meaning": "publicar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 84,
+    "verb": "bring together",
+    "meaning": "reunir",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 85,
+    "verb": "brush aside",
+    "meaning": "ignorar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 86,
+    "verb": "brush off",
+    "meaning": "desestimar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 87,
+    "verb": "buckle up",
+    "meaning": "abrocharse el cinturón",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 88,
+    "verb": "bundle up",
+    "meaning": "abrigarse",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 89,
+    "verb": "burn off",
+    "meaning": "quemar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 90,
+    "verb": "burn up",
+    "meaning": "consumirse por el fuego",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 91,
+    "verb": "button up",
+    "meaning": "abrochar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 92,
+    "verb": "buy out",
+    "meaning": "comprar la participación de",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 93,
+    "verb": "buy up",
+    "meaning": "comprar masivamente",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 94,
+    "verb": "call for",
+    "meaning": "requerir",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 95,
+    "verb": "call in",
+    "meaning": "hacer venir",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 96,
+    "verb": "call up",
+    "meaning": "llamar por teléfono a",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 97,
+    "verb": "camp out",
+    "meaning": "acampar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 98,
+    "verb": "care for",
+    "meaning": "cuidar de",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 99,
+    "verb": "carry over",
+    "meaning": "trasladar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 100,
+    "verb": "cash in",
+    "meaning": "aprovecharse",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 101,
+    "verb": "catch up with",
+    "meaning": "alcanzar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 102,
+    "verb": "chase up",
+    "meaning": "reclamar información sobre",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 103,
+    "verb": "check on",
+    "meaning": "comprobar el estado de",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 104,
+    "verb": "check over",
+    "meaning": "revisar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 105,
+    "verb": "check through",
+    "meaning": "examinar detenidamente",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 106,
+    "verb": "chop up",
+    "meaning": "trocear",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 107,
+    "verb": "clear away",
+    "meaning": "retirar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 108,
+    "verb": "clear up",
+    "meaning": "aclarar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 109,
+    "verb": "climb down",
+    "meaning": "rectificar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 110,
+    "verb": "cling to",
+    "meaning": "aferrarse a",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 111,
+    "verb": "clog up",
+    "meaning": "obstruir",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 112,
+    "verb": "close in",
+    "meaning": "acercarse",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 113,
+    "verb": "come about",
+    "meaning": "ocurrir",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 114,
+    "verb": "come along",
+    "meaning": "acompañar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 115,
+    "verb": "come apart",
+    "meaning": "desmontarse",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 116,
+    "verb": "come around",
+    "meaning": "cambiar de opinión",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 117,
+    "verb": "come back",
+    "meaning": "regresar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 118,
+    "verb": "come by",
+    "meaning": "conseguir",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 119,
+    "verb": "come clean",
+    "meaning": "confesar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 120,
+    "verb": "come down",
+    "meaning": "bajar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 121,
+    "verb": "come forward",
+    "meaning": "presentarse voluntariamente",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 122,
+    "verb": "come from",
+    "meaning": "proceder de",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 123,
+    "verb": "come out",
+    "meaning": "publicarse",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 124,
+    "verb": "come over",
+    "meaning": "venir de visita",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 125,
+    "verb": "come through",
+    "meaning": "superar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 126,
+    "verb": "come up",
+    "meaning": "surgir",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 127,
+    "verb": "cool down",
+    "meaning": "enfriarse",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 128,
+    "verb": "cope with",
+    "meaning": "hacer frente a",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 129,
+    "verb": "count on",
+    "meaning": "contar con",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 130,
+    "verb": "count out",
+    "meaning": "excluir",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 131,
+    "verb": "crack down on",
+    "meaning": "tomar medidas contra",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 132,
+    "verb": "crop up",
+    "meaning": "surgir",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 133,
+    "verb": "cross out",
+    "meaning": "tachar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 134,
+    "verb": "curl up",
+    "meaning": "acurrucarse",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 135,
+    "verb": "cut back",
+    "meaning": "reducir",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 136,
+    "verb": "cut down",
+    "meaning": "talar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 137,
+    "verb": "cut in",
+    "meaning": "interrumpir",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 138,
+    "verb": "cut off",
+    "meaning": "cortar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 139,
+    "verb": "cut out",
+    "meaning": "eliminar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 140,
+    "verb": "cut through",
+    "meaning": "atravesar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 141,
+    "verb": "dash off",
+    "meaning": "escribir rápidamente",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 142,
+    "verb": "dawn on",
+    "meaning": "resultar evidente para",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 143,
+    "verb": "deal with",
+    "meaning": "ocuparse de",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 144,
+    "verb": "delve into",
+    "meaning": "profundizar en",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 145,
+    "verb": "dial in",
+    "meaning": "conectarse por teléfono",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 146,
+    "verb": "die away",
+    "meaning": "desvanecerse",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 147,
+    "verb": "die down",
+    "meaning": "amainar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 148,
+    "verb": "die out",
+    "meaning": "extinguirse",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 149,
+    "verb": "dig in",
+    "meaning": "empezar a comer",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 150,
+    "verb": "dig up",
+    "meaning": "desenterrar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 151,
+    "verb": "dish out",
+    "meaning": "repartir",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 152,
+    "verb": "do away with",
+    "meaning": "eliminar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 153,
+    "verb": "do over",
+    "meaning": "hacer de nuevo",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 154,
+    "verb": "do up",
+    "meaning": "abrochar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 155,
+    "verb": "do without",
+    "meaning": "prescindir de",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 156,
+    "verb": "double up",
+    "meaning": "compartir",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 157,
+    "verb": "drag on",
+    "meaning": "prolongarse",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 158,
+    "verb": "draw back",
+    "meaning": "retroceder",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 159,
+    "verb": "draw in",
+    "meaning": "atraer",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 160,
+    "verb": "draw on",
+    "meaning": "recurrir a",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 161,
+    "verb": "draw out",
+    "meaning": "prolongar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 162,
+    "verb": "draw up",
+    "meaning": "redactar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 163,
+    "verb": "dream up",
+    "meaning": "inventar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 164,
+    "verb": "dress up",
+    "meaning": "vestirse elegantemente",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 165,
+    "verb": "drive away",
+    "meaning": "ahuyentar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 166,
+    "verb": "drop back",
+    "meaning": "quedarse atrás",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 167,
+    "verb": "drop by",
+    "meaning": "pasar de visita",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 168,
+    "verb": "drop in",
+    "meaning": "visitar informalmente",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 169,
+    "verb": "drop off",
+    "meaning": "dejar a alguien",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 170,
+    "verb": "drop out",
+    "meaning": "abandonar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 171,
+    "verb": "drum up",
+    "meaning": "generar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 172,
+    "verb": "ease off",
+    "meaning": "disminuir",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 173,
+    "verb": "eat out",
+    "meaning": "comer fuera",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 174,
+    "verb": "eat up",
+    "meaning": "comerse todo",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 175,
+    "verb": "end up",
+    "meaning": "acabar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 176,
+    "verb": "face up to",
+    "meaning": "afrontar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 177,
+    "verb": "fall apart",
+    "meaning": "deshacerse",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 178,
+    "verb": "fall back on",
+    "meaning": "recurrir a",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 179,
+    "verb": "fall behind",
+    "meaning": "retrasarse",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 180,
+    "verb": "fall down",
+    "meaning": "caerse",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 181,
+    "verb": "fall for",
+    "meaning": "dejarse engañar por",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 182,
+    "verb": "fall off",
+    "meaning": "caerse de",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 183,
+    "verb": "fall out",
+    "meaning": "pelearse",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 184,
+    "verb": "fall through",
+    "meaning": "fracasar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 185,
+    "verb": "feel for",
+    "meaning": "compadecer a",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 186,
+    "verb": "feel like",
+    "meaning": "tener ganas de",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 187,
+    "verb": "fight back",
+    "meaning": "contraatacar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 188,
+    "verb": "figure out",
+    "meaning": "averiguar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 189,
+    "verb": "fill in",
+    "meaning": "rellenar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 190,
+    "verb": "fill out",
+    "meaning": "cumplimentar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 191,
+    "verb": "fill up",
+    "meaning": "llenar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 192,
+    "verb": "find out",
+    "meaning": "descubrir",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 193,
+    "verb": "fit in",
+    "meaning": "encajar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 194,
+    "verb": "fix up",
+    "meaning": "arreglar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 195,
+    "verb": "follow up",
+    "meaning": "hacer seguimiento de",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 196,
+    "verb": "fool around",
+    "meaning": "hacer tonterías",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 197,
+    "verb": "get across",
+    "meaning": "comunicar eficazmente",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 198,
+    "verb": "get ahead",
+    "meaning": "progresar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 199,
+    "verb": "get along",
+    "meaning": "llevarse bien",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 200,
+    "verb": "get around",
+    "meaning": "desplazarse",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 201,
+    "verb": "get away",
+    "meaning": "escaparse",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 202,
+    "verb": "get back",
+    "meaning": "regresar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 203,
+    "verb": "get by",
+    "meaning": "arreglárselas",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 204,
+    "verb": "get down",
+    "meaning": "bajar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 205,
+    "verb": "get down to",
+    "meaning": "ponerse a",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 206,
+    "verb": "get in",
+    "meaning": "entrar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 207,
+    "verb": "get into",
+    "meaning": "aficionarse a",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 208,
+    "verb": "get off",
+    "meaning": "bajarse de",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 209,
+    "verb": "get on",
+    "meaning": "subirse a",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 210,
+    "verb": "get out",
+    "meaning": "salir",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 211,
+    "verb": "get over",
+    "meaning": "superar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 212,
+    "verb": "get through",
+    "meaning": "terminar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 213,
+    "verb": "get together",
+    "meaning": "reunirse",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 214,
+    "verb": "get up",
+    "meaning": "levantarse",
+    "status": "entrada ampliada en U01"
+  },
+  {
+    "id": 215,
+    "verb": "give away",
+    "meaning": "regalar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 216,
+    "verb": "give back",
+    "meaning": "devolver",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 217,
+    "verb": "give in",
+    "meaning": "ceder",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 218,
+    "verb": "give off",
+    "meaning": "desprender",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 219,
+    "verb": "give out",
+    "meaning": "repartir",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 220,
+    "verb": "give up",
+    "meaning": "dejar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 221,
+    "verb": "go about",
+    "meaning": "abordar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 222,
+    "verb": "go after",
+    "meaning": "perseguir",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 223,
+    "verb": "go ahead",
+    "meaning": "seguir adelante",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 224,
+    "verb": "go along with",
+    "meaning": "aceptar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 225,
+    "verb": "go away",
+    "meaning": "marcharse",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 226,
+    "verb": "go back",
+    "meaning": "volver",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 227,
+    "verb": "go by",
+    "meaning": "transcurrir",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 228,
+    "verb": "go down",
+    "meaning": "descender",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 229,
+    "verb": "go for",
+    "meaning": "optar por",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 230,
+    "verb": "go in",
+    "meaning": "entrar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 231,
+    "verb": "go into",
+    "meaning": "examinar en detalle",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 232,
+    "verb": "go off",
+    "meaning": "sonar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 233,
+    "verb": "go on",
+    "meaning": "continuar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 234,
+    "verb": "go out",
+    "meaning": "salir",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 235,
+    "verb": "go over",
+    "meaning": "repasar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 236,
+    "verb": "go through",
+    "meaning": "revisar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 237,
+    "verb": "go under",
+    "meaning": "quebrar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 238,
+    "verb": "go up",
+    "meaning": "subir",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 239,
+    "verb": "go with",
+    "meaning": "combinar con",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 240,
+    "verb": "go without",
+    "meaning": "prescindir de",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 241,
+    "verb": "grow apart",
+    "meaning": "distanciarse",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 242,
+    "verb": "grow into",
+    "meaning": "adaptarse a",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 243,
+    "verb": "grow out of",
+    "meaning": "dejar atrás",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 244,
+    "verb": "grow up",
+    "meaning": "crecer",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 245,
+    "verb": "hand back",
+    "meaning": "devolver",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 246,
+    "verb": "hand down",
+    "meaning": "transmitir",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 247,
+    "verb": "hand in",
+    "meaning": "entregar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 248,
+    "verb": "hand out",
+    "meaning": "repartir",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 249,
+    "verb": "hand over",
+    "meaning": "entregar el control de",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 250,
+    "verb": "hang around",
+    "meaning": "merodear",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 251,
+    "verb": "hang back",
+    "meaning": "quedarse atrás",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 252,
+    "verb": "hang on",
+    "meaning": "esperar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 253,
+    "verb": "hang out",
+    "meaning": "pasar el rato",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 254,
+    "verb": "hang up",
+    "meaning": "colgar el teléfono",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 255,
+    "verb": "head for",
+    "meaning": "dirigirse a",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 256,
+    "verb": "head off",
+    "meaning": "salir hacia",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 257,
+    "verb": "hear from",
+    "meaning": "recibir noticias de",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 258,
+    "verb": "hear of",
+    "meaning": "haber oído hablar de",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 259,
+    "verb": "help out",
+    "meaning": "echar una mano",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 260,
+    "verb": "hold back",
+    "meaning": "contener",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 261,
+    "verb": "hold on",
+    "meaning": "esperar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 262,
+    "verb": "hold out",
+    "meaning": "resistir",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 263,
+    "verb": "hold up",
+    "meaning": "retrasar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 264,
+    "verb": "hurry up",
+    "meaning": "darse prisa",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 265,
+    "verb": "iron out",
+    "meaning": "resolver",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 266,
+    "verb": "join in",
+    "meaning": "participar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 267,
+    "verb": "keep away",
+    "meaning": "mantenerse alejado",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 268,
+    "verb": "keep back",
+    "meaning": "retener",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 269,
+    "verb": "keep down",
+    "meaning": "mantener bajo",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 270,
+    "verb": "keep off",
+    "meaning": "no pisar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 271,
+    "verb": "keep on",
+    "meaning": "seguir",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 272,
+    "verb": "keep out",
+    "meaning": "mantenerse fuera",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 273,
+    "verb": "keep up",
+    "meaning": "mantener el ritmo",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 274,
+    "verb": "kick off",
+    "meaning": "dar comienzo",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 275,
+    "verb": "knock down",
+    "meaning": "derribar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 276,
+    "verb": "knock out",
+    "meaning": "dejar inconsciente a",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 277,
+    "verb": "lay down",
+    "meaning": "establecer",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 278,
+    "verb": "lay off",
+    "meaning": "despedir",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 279,
+    "verb": "lead to",
+    "meaning": "conducir a",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 280,
+    "verb": "leave behind",
+    "meaning": "dejar atrás",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 281,
+    "verb": "leave out",
+    "meaning": "omitir",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 282,
+    "verb": "let down",
+    "meaning": "decepcionar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 283,
+    "verb": "let in",
+    "meaning": "dejar entrar a",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 284,
+    "verb": "let off",
+    "meaning": "perdonar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 285,
+    "verb": "let out",
+    "meaning": "soltar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 286,
+    "verb": "lie down",
+    "meaning": "tumbarse",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 287,
+    "verb": "light up",
+    "meaning": "iluminar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 288,
+    "verb": "line up",
+    "meaning": "hacer cola",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 289,
+    "verb": "live on",
+    "meaning": "vivir de",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 290,
+    "verb": "live up to",
+    "meaning": "estar a la altura de",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 291,
+    "verb": "lock up",
+    "meaning": "cerrar con llave",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 292,
+    "verb": "log in",
+    "meaning": "iniciar sesión",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 293,
+    "verb": "log out",
+    "meaning": "cerrar sesión",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 294,
+    "verb": "look after",
+    "meaning": "cuidar de",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 295,
+    "verb": "look ahead",
+    "meaning": "mirar hacia el futuro",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 296,
+    "verb": "look around",
+    "meaning": "mirar alrededor",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 297,
+    "verb": "look at",
+    "meaning": "mirar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 298,
+    "verb": "look back",
+    "meaning": "recordar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 299,
+    "verb": "look down on",
+    "meaning": "menospreciar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 300,
+    "verb": "look for",
+    "meaning": "buscar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 301,
+    "verb": "look forward to",
+    "meaning": "esperar con ilusión",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 302,
+    "verb": "look into",
+    "meaning": "investigar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 303,
+    "verb": "look out",
+    "meaning": "tener cuidado",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 304,
+    "verb": "look over",
+    "meaning": "revisar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 305,
+    "verb": "look through",
+    "meaning": "hojear",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 306,
+    "verb": "look up",
+    "meaning": "buscar información",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 307,
+    "verb": "look up to",
+    "meaning": "admirar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 308,
+    "verb": "make for",
+    "meaning": "dirigirse a",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 309,
+    "verb": "make out",
+    "meaning": "distinguir",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 310,
+    "verb": "make up",
+    "meaning": "inventar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 311,
+    "verb": "make up for",
+    "meaning": "compensar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 312,
+    "verb": "mark down",
+    "meaning": "rebajar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 313,
+    "verb": "mark up",
+    "meaning": "aumentar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 314,
+    "verb": "mess around",
+    "meaning": "perder el tiempo",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 315,
+    "verb": "mess up",
+    "meaning": "estropear",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 316,
+    "verb": "mix up",
+    "meaning": "confundir",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 317,
+    "verb": "move in",
+    "meaning": "mudarse a una vivienda",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 318,
+    "verb": "move on",
+    "meaning": "pasar a otra cosa",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 319,
+    "verb": "move out",
+    "meaning": "mudarse fuera",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 320,
+    "verb": "move up",
+    "meaning": "ascender",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 321,
+    "verb": "narrow down",
+    "meaning": "reducir",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 322,
+    "verb": "nod off",
+    "meaning": "quedarse dormido",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 323,
+    "verb": "note down",
+    "meaning": "anotar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 324,
+    "verb": "open up",
+    "meaning": "abrir",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 325,
+    "verb": "opt out",
+    "meaning": "excluirse voluntariamente",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 326,
+    "verb": "own up",
+    "meaning": "confesar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 327,
+    "verb": "pack up",
+    "meaning": "recoger",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 328,
+    "verb": "pass away",
+    "meaning": "fallecer",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 329,
+    "verb": "pass by",
+    "meaning": "pasar junto a",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 330,
+    "verb": "pass on",
+    "meaning": "transmitir",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 331,
+    "verb": "pass out",
+    "meaning": "desmayarse",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 332,
+    "verb": "pay back",
+    "meaning": "devolver",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 333,
+    "verb": "pay off",
+    "meaning": "dar resultado",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 334,
+    "verb": "pick out",
+    "meaning": "escoger",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 335,
+    "verb": "pick up",
+    "meaning": "recoger",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 336,
+    "verb": "pin down",
+    "meaning": "determinar con precisión",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 337,
+    "verb": "play down",
+    "meaning": "restar importancia a",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 338,
+    "verb": "play up",
+    "meaning": "exagerar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 339,
+    "verb": "point out",
+    "meaning": "señalar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 340,
+    "verb": "pop in",
+    "meaning": "pasar un momento",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 341,
+    "verb": "pull apart",
+    "meaning": "separar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 342,
+    "verb": "pull away",
+    "meaning": "arrancar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 343,
+    "verb": "pull down",
+    "meaning": "demoler",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 344,
+    "verb": "pull in",
+    "meaning": "llegar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 345,
+    "verb": "pull off",
+    "meaning": "lograr",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 346,
+    "verb": "pull out",
+    "meaning": "retirarse",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 347,
+    "verb": "pull over",
+    "meaning": "apartarse y parar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 348,
+    "verb": "pull through",
+    "meaning": "recuperarse",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 349,
+    "verb": "push ahead",
+    "meaning": "avanzar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 350,
+    "verb": "push back",
+    "meaning": "posponer",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 351,
+    "verb": "put aside",
+    "meaning": "reservar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 352,
+    "verb": "put away",
+    "meaning": "guardar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 353,
+    "verb": "put back",
+    "meaning": "volver a colocar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 354,
+    "verb": "put down",
+    "meaning": "dejar sobre una superficie",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 355,
+    "verb": "put forward",
+    "meaning": "proponer",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 356,
+    "verb": "put off",
+    "meaning": "aplazar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 357,
+    "verb": "put on",
+    "meaning": "ponerse",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 358,
+    "verb": "put out",
+    "meaning": "apagar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 359,
+    "verb": "put through",
+    "meaning": "comunicar por teléfono",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 360,
+    "verb": "put together",
+    "meaning": "montar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 361,
+    "verb": "put up",
+    "meaning": "colocar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 362,
+    "verb": "put up with",
+    "meaning": "soportar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 363,
+    "verb": "reach out",
+    "meaning": "contactar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 364,
+    "verb": "read out",
+    "meaning": "leer en voz alta",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 365,
+    "verb": "read through",
+    "meaning": "leer de principio a fin",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 366,
+    "verb": "rely on",
+    "meaning": "depender de",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 367,
+    "verb": "ring back",
+    "meaning": "devolver la llamada",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 368,
+    "verb": "ring up",
+    "meaning": "llamar por teléfono a",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 369,
+    "verb": "rip off",
+    "meaning": "estafar a",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 370,
+    "verb": "roll out",
+    "meaning": "lanzar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 371,
+    "verb": "round off",
+    "meaning": "rematar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 372,
+    "verb": "rule out",
+    "meaning": "descartar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 373,
+    "verb": "run across",
+    "meaning": "encontrar por casualidad",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 374,
+    "verb": "run after",
+    "meaning": "correr detrás de",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 375,
+    "verb": "run away",
+    "meaning": "huir",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 376,
+    "verb": "run down",
+    "meaning": "criticar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 377,
+    "verb": "run into",
+    "meaning": "encontrarse con",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 378,
+    "verb": "run out of",
+    "meaning": "quedarse sin",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 379,
+    "verb": "run over",
+    "meaning": "atropellar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 380,
+    "verb": "run through",
+    "meaning": "repasar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 381,
+    "verb": "save up",
+    "meaning": "ahorrar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 382,
+    "verb": "see off",
+    "meaning": "despedir a",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 383,
+    "verb": "see through",
+    "meaning": "descubrir el engaño de",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 384,
+    "verb": "see to",
+    "meaning": "ocuparse de",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 385,
+    "verb": "sell off",
+    "meaning": "liquidar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 386,
+    "verb": "sell out",
+    "meaning": "agotar existencias",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 387,
+    "verb": "send back",
+    "meaning": "devolver",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 388,
+    "verb": "send for",
+    "meaning": "mandar llamar a",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 389,
+    "verb": "send in",
+    "meaning": "enviar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 390,
+    "verb": "send out",
+    "meaning": "distribuir",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 391,
+    "verb": "set about",
+    "meaning": "ponerse a",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 392,
+    "verb": "set aside",
+    "meaning": "reservar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 393,
+    "verb": "set back",
+    "meaning": "retrasar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 394,
+    "verb": "set off",
+    "meaning": "partir",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 395,
+    "verb": "set out",
+    "meaning": "emprender",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 396,
+    "verb": "set up",
+    "meaning": "establecer",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 397,
+    "verb": "settle down",
+    "meaning": "establecerse",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 398,
+    "verb": "settle for",
+    "meaning": "conformarse con",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 399,
+    "verb": "shake off",
+    "meaning": "librarse de",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 400,
+    "verb": "show around",
+    "meaning": "enseñar un lugar a",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 401,
+    "verb": "show off",
+    "meaning": "presumir",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 402,
+    "verb": "show up",
+    "meaning": "aparecer",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 403,
+    "verb": "shut down",
+    "meaning": "apagar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 404,
+    "verb": "shut out",
+    "meaning": "excluir",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 405,
+    "verb": "shut up",
+    "meaning": "callarse",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 406,
+    "verb": "sign in",
+    "meaning": "registrar la entrada",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 407,
+    "verb": "sign off",
+    "meaning": "despedirse",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 408,
+    "verb": "sign out",
+    "meaning": "registrar la salida",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 409,
+    "verb": "sign up",
+    "meaning": "inscribirse",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 410,
+    "verb": "sit back",
+    "meaning": "relajarse",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 411,
+    "verb": "sit down",
+    "meaning": "sentarse",
+    "status": "entrada ampliada en U01"
+  },
+  {
+    "id": 412,
+    "verb": "sit up",
+    "meaning": "incorporarse",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 413,
+    "verb": "sleep in",
+    "meaning": "dormir hasta tarde",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 414,
+    "verb": "slow down",
+    "meaning": "reducir la velocidad",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 415,
+    "verb": "sort out",
+    "meaning": "resolver",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 416,
+    "verb": "speak out",
+    "meaning": "manifestarse abiertamente",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 417,
+    "verb": "speak up",
+    "meaning": "hablar más alto",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 418,
+    "verb": "speed up",
+    "meaning": "acelerar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 419,
+    "verb": "split up",
+    "meaning": "separarse",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 420,
+    "verb": "stand by",
+    "meaning": "apoyar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 421,
+    "verb": "stand for",
+    "meaning": "representar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 422,
+    "verb": "stand out",
+    "meaning": "destacar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 423,
+    "verb": "stand up",
+    "meaning": "ponerse de pie",
+    "status": "entrada ampliada en U01"
+  },
+  {
+    "id": 424,
+    "verb": "stand up for",
+    "meaning": "defender",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 425,
+    "verb": "start off",
+    "meaning": "comenzar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 426,
+    "verb": "start over",
+    "meaning": "empezar de nuevo",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 427,
+    "verb": "stay away",
+    "meaning": "mantenerse alejado",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 428,
+    "verb": "stay in",
+    "meaning": "quedarse en casa",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 429,
+    "verb": "stay up",
+    "meaning": "acostarse tarde",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 430,
+    "verb": "step down",
+    "meaning": "dimitir",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 431,
+    "verb": "step in",
+    "meaning": "intervenir",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 432,
+    "verb": "step up",
+    "meaning": "intensificar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 433,
+    "verb": "stick around",
+    "meaning": "quedarse",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 434,
+    "verb": "stick to",
+    "meaning": "atenerse a",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 435,
+    "verb": "stock up",
+    "meaning": "abastecerse",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 436,
+    "verb": "stop by",
+    "meaning": "pasar de visita",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 437,
+    "verb": "sum up",
+    "meaning": "resumir",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 438,
+    "verb": "switch off",
+    "meaning": "apagar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 439,
+    "verb": "switch on",
+    "meaning": "encender",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 440,
+    "verb": "take after",
+    "meaning": "parecerse a",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 441,
+    "verb": "take apart",
+    "meaning": "desmontar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 442,
+    "verb": "take away",
+    "meaning": "retirar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 443,
+    "verb": "take back",
+    "meaning": "devolver",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 444,
+    "verb": "take down",
+    "meaning": "anotar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 445,
+    "verb": "take in",
+    "meaning": "asimilar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 446,
+    "verb": "take off",
+    "meaning": "despegar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 447,
+    "verb": "take on",
+    "meaning": "asumir",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 448,
+    "verb": "take out",
+    "meaning": "sacar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 449,
+    "verb": "take over",
+    "meaning": "hacerse cargo de",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 450,
+    "verb": "take up",
+    "meaning": "empezar a practicar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 451,
+    "verb": "talk over",
+    "meaning": "debatir",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 452,
+    "verb": "talk through",
+    "meaning": "explicar paso a paso",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 453,
+    "verb": "tear down",
+    "meaning": "derribar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 454,
+    "verb": "tear up",
+    "meaning": "romper en pedazos",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 455,
+    "verb": "tell apart",
+    "meaning": "distinguir",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 456,
+    "verb": "think ahead",
+    "meaning": "anticiparse",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 457,
+    "verb": "think over",
+    "meaning": "considerar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 458,
+    "verb": "think through",
+    "meaning": "analizar detenidamente",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 459,
+    "verb": "throw away",
+    "meaning": "tirar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 460,
+    "verb": "throw out",
+    "meaning": "desechar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 461,
+    "verb": "tidy up",
+    "meaning": "ordenar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 462,
+    "verb": "tie up",
+    "meaning": "atar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 463,
+    "verb": "tone down",
+    "meaning": "suavizar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 464,
+    "verb": "top up",
+    "meaning": "recargar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 465,
+    "verb": "touch on",
+    "meaning": "mencionar brevemente",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 466,
+    "verb": "track down",
+    "meaning": "localizar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 467,
+    "verb": "trade in",
+    "meaning": "entregar a cambio de otro",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 468,
+    "verb": "try on",
+    "meaning": "probarse",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 469,
+    "verb": "try out",
+    "meaning": "probar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 470,
+    "verb": "turn around",
+    "meaning": "darse la vuelta",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 471,
+    "verb": "turn away",
+    "meaning": "rechazar la entrada a",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 472,
+    "verb": "turn back",
+    "meaning": "regresar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 473,
+    "verb": "turn down",
+    "meaning": "rechazar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 474,
+    "verb": "turn in",
+    "meaning": "entregar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 475,
+    "verb": "turn into",
+    "meaning": "convertirse en",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 476,
+    "verb": "turn off",
+    "meaning": "apagar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 477,
+    "verb": "turn on",
+    "meaning": "encender",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 478,
+    "verb": "turn out",
+    "meaning": "resultar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 479,
+    "verb": "turn over",
+    "meaning": "dar la vuelta a",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 480,
+    "verb": "turn up",
+    "meaning": "aparecer",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 481,
+    "verb": "use up",
+    "meaning": "agotar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 482,
+    "verb": "wake up",
+    "meaning": "despertarse",
+    "status": "entrada ampliada en U01"
+  },
+  {
+    "id": 483,
+    "verb": "walk away",
+    "meaning": "alejarse",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 484,
+    "verb": "walk out",
+    "meaning": "marcharse en protesta",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 485,
+    "verb": "warm up",
+    "meaning": "calentar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 486,
+    "verb": "wash up",
+    "meaning": "lavar los platos",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 487,
+    "verb": "watch out",
+    "meaning": "tener cuidado",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 488,
+    "verb": "wear out",
+    "meaning": "desgastar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 489,
+    "verb": "weed out",
+    "meaning": "eliminar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 490,
+    "verb": "weigh up",
+    "meaning": "sopesar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 491,
+    "verb": "wind down",
+    "meaning": "relajarse",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 492,
+    "verb": "wind up",
+    "meaning": "terminar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 493,
+    "verb": "wipe out",
+    "meaning": "eliminar por completo",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 494,
+    "verb": "work on",
+    "meaning": "trabajar en",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 495,
+    "verb": "work out",
+    "meaning": "resolver",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 496,
+    "verb": "wrap up",
+    "meaning": "concluir",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 497,
+    "verb": "write back",
+    "meaning": "responder por escrito",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 498,
+    "verb": "write down",
+    "meaning": "anotar",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 499,
+    "verb": "write off",
+    "meaning": "dar por perdido",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  },
+  {
+    "id": 500,
+    "verb": "write up",
+    "meaning": "redactar formalmente",
+    "status": "glosa del PDF; ampliación individual pendiente"
+  }
+]
